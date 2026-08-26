@@ -1,0 +1,12 @@
+[Desktop Entry]
+Type=Application
+Name=Field Console
+GenericName=Console client
+Comment=SSH, Telnet, serial and raw console sessions to network gear
+Exec=fieldconsole
+Icon=com.labaccessnow.fieldconsole
+Terminal=false
+Categories=Network;RemoteAccess;
+Keywords=ssh;telnet;serial;console;terminal;network;router;switch;
+StartupNotify=true
+StartupWMClass=com.labaccessnow.fieldconsole
